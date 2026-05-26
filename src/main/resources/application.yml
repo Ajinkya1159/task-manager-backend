@@ -1,0 +1,29 @@
+kind: Application
+spring:
+  application:
+    name: task-crud-app
+
+  server:
+  port: 8080
+
+  Profile:
+    active:dev
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/task_crud_db?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+
+
+
